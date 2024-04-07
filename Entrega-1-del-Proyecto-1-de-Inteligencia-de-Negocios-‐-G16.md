@@ -7,6 +7,6 @@
 ## **Enlace al video:**
 [Video](https://www.youtube.com/watch?v=ujriV3vkC9w)
 ## **Notebook para ejecutar los modelos:**
-[Notebook](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/f3f784445196370e71aabe3e6777de52faea1dcc/Proyecto1_BI.ipynb)
+[Notebook](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/9787b4ebcb85fc01b776e14de7226b634808d25e/proyecto1_etapa1_BI.ipynb)
 ## **Datos de prueba con la etiqueta asignada:**
-[Archivo de Datos de prueba](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/f3f784445196370e71aabe3e6777de52faea1dcc/particion_prueba_estudiantes.csv)
+[Datos](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/9787b4ebcb85fc01b776e14de7226b634808d25e/data/particion_prueba_grupo16.csv)
