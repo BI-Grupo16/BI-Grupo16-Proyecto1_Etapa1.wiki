@@ -9,6 +9,6 @@
 
 Clave del padlet: BIProyBI241
 ## **Notebook para ejecutar los modelos:**
-[Notebook](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/9787b4ebcb85fc01b776e14de7226b634808d25e/proyecto1_etapa1_BI.ipynb)
+[Notebook](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/main/proyecto1_etapa1_BI.ipynb)
 ## **Datos de prueba con la etiqueta asignada:**
 [Datos](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/9787b4ebcb85fc01b776e14de7226b634808d25e/data/particion_prueba_grupo16.csv)
