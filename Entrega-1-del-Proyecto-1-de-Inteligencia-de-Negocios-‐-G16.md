@@ -1,7 +1,8 @@
-## Miembros:
-* David Cuevas
-* Samuel Jimenez
-* Eduardo Alba
+## Miembros Grupo 16:
+- Samuel Alejandro Jiménez Ramírez - 202116652
+- Eduardo José Herrera Alba – 201912865 
+- David Cuevas Alba - 202122284
+
 ## **Documento de la Entrega:**
 [Documento](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/main/Informe%20-%20Proyecto%201%20Etapa%201.pdf)
 ## **Enlace al video:**
@@ -11,4 +12,4 @@ Clave del padlet: BIProyBI241
 ## **Notebook para ejecutar los modelos:**
 [Notebook](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/main/proyecto1_etapa1_BI.ipynb)
 ## **Datos de prueba con la etiqueta asignada:**
-[Datos](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/9787b4ebcb85fc01b776e14de7226b634808d25e/data/particion_prueba_grupo16.csv)
+[Datos](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/main/data/particion_prueba_grupo16.csv)
